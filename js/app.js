@@ -801,6 +801,9 @@ function closeModal() {
     modal.scrollTop = 0;
   }
   document.body.classList.remove("overflow-hidden");
+  document.body.style.overflow = "";
+  document.documentElement.classList.remove("overflow-hidden");
+  document.documentElement.style.overflow = "";
 }
 
 // ESC key to close modal
@@ -2798,11 +2801,7 @@ function openHonoreeModal(honoreeId) {
   const person = allHonorees.find((h) => h.id === honoreeId);
   if (!person) return;
 
-  const modal = document.getElementById("app-modal");
-  const modalContent = document.getElementById("modal-content");
-  if (!modal || !modalContent) return;
-
-  modalContent.innerHTML = `
+  const html = `
     <div class="bg-[#0B2341] text-white p-6 sm:p-8 relative">
       <button onclick="closeModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition">
         <i data-lucide="x" class="w-5 h-5"></i>
@@ -2868,10 +2867,7 @@ function openHonoreeModal(honoreeId) {
     </div>
   `;
 
-  modal.classList.remove("hidden");
-  modal.classList.add("flex");
-  document.body.style.overflow = "hidden";
-  initLucide();
+  openModal(html);
 }
 window.openHonoreeModal = openHonoreeModal;
 
@@ -3145,11 +3141,7 @@ function openNewsModal(newsId) {
   const item = NEWS_DATA[newsId];
   if (!item) return;
 
-  const modal = document.getElementById("app-modal");
-  const modalContent = document.getElementById("modal-content");
-  if (!modal || !modalContent) return;
-
-  modalContent.innerHTML = `
+  const html = `
     <div class="relative">
       <div class="aspect-video w-full overflow-hidden bg-slate-950">
         <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover" />
@@ -3181,10 +3173,7 @@ function openNewsModal(newsId) {
     </div>
   `;
 
-  modal.classList.remove("hidden");
-  modal.classList.add("flex");
-  document.body.style.overflow = "hidden";
-  initLucide();
+  openModal(html);
 }
 window.openNewsModal = openNewsModal;
 
@@ -3373,11 +3362,7 @@ function openGalleryModal(galId) {
   const prevItem = activeList[(idx - 1 + activeList.length) % activeList.length];
   const nextItem = activeList[(idx + 1) % activeList.length];
 
-  const modal = document.getElementById("app-modal");
-  const modalContent = document.getElementById("modal-content");
-  if (!modal || !modalContent) return;
-
-  modalContent.innerHTML = `
+  const html = `
     <div class="relative bg-slate-950">
       <div class="aspect-video w-full overflow-hidden">
         <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover" />
@@ -3414,10 +3399,7 @@ function openGalleryModal(galId) {
     </div>
   `;
 
-  modal.classList.remove("hidden");
-  modal.classList.add("flex");
-  document.body.style.overflow = "hidden";
-  initLucide();
+  openModal(html);
 }
 window.openGalleryModal = openGalleryModal;
 
@@ -3796,10 +3778,6 @@ function openAccountModal() {
     return;
   }
 
-  const modal = document.getElementById("app-modal");
-  const modalContent = document.getElementById("modal-content");
-  if (!modal || !modalContent) return;
-
   const initials = escapeHtml(getUserInitials(user.displayName));
   const safeName = escapeHtml(user.displayName);
   const safeEmail = escapeHtml(user.email);
@@ -3807,7 +3785,7 @@ function openAccountModal() {
   const safeCohort = escapeHtml(user.cohort);
   const safeMsv = escapeHtml(user.studentId);
 
-  modalContent.innerHTML = `
+  const html = `
     <div class="p-6 sm:p-8">
       <div class="flex items-start justify-between gap-4 pb-5 border-b border-slate-100 mb-6">
         <div class="flex items-center gap-3.5 min-w-0">
@@ -3871,10 +3849,7 @@ function openAccountModal() {
     </div>
   `;
 
-  modal.classList.remove("hidden");
-  modal.classList.add("flex");
-  document.body.style.overflow = "hidden";
-  initLucide();
+  openModal(html);
 }
 window.openAccountModal = openAccountModal;
 
@@ -3883,10 +3858,6 @@ function openLoginModal(opts = {}) {
     openAccountModal();
     return;
   }
-
-  const modal = document.getElementById("app-modal");
-  const modalContent = document.getElementById("modal-content");
-  if (!modal || !modalContent) return;
 
   const savedAccounts = (state.testAccounts || []).slice(0, 3);
   const recentHtml = savedAccounts.length > 0 ? `
@@ -3903,7 +3874,7 @@ function openLoginModal(opts = {}) {
     </div>
   ` : "";
 
-  modalContent.innerHTML = `
+  const html = `
     <div class="p-6 sm:p-8">
       <div class="flex items-center justify-between pb-4 border-b border-slate-100 mb-6">
         <div class="flex items-center gap-3">
@@ -3973,10 +3944,7 @@ function openLoginModal(opts = {}) {
     </div>
   `;
 
-  modal.classList.remove("hidden");
-  modal.classList.add("flex");
-  document.body.style.overflow = "hidden";
-  initLucide();
+  openModal(html);
   setTimeout(() => {
     const inp = document.getElementById("vnu-login-email");
     if (inp) inp.focus();
