@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 - Không tìm thấy trang | ULIS Vibe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      background: #f8fafc;
+      color: #0b2341;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 460px;
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 18px 40px -18px rgba(11, 35, 65, 0.16);
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #002b7f;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 48px;
+      font-weight: 800;
+      line-height: 1;
+      color: #002b7f;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #475569;
+      margin-bottom: 24px;
+    }
+    .btn {
+      display: inline-block;
+      background: #002b7f;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: #001e5b; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">ULIS Vibe • Nhóm 109</span>
+    <h1>404</h1>
+    <p>Đường dẫn bạn truy cập không tồn tại hoặc đã được di chuyển.</p>
+    <a id="home-link" href="./index.html" class="btn">Về trang chủ ULIS Vibe</a>
+  </main>
+  <script>
+    (function () {
+      var host = window.location.hostname;
+      var parts = window.location.pathname.split('/').filter(Boolean);
+      var base = (host.endsWith('.github.io') && parts.length > 0) ? '/' + parts[0] + '/' : '/';
+      var link = document.getElementById('home-link');
+      if (link) link.href = base;
+    })();
+  </script>
+</body>
+</html>

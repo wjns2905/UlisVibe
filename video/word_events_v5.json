@@ -1,0 +1,751 @@
+{
+  "fps": 60,
+  "durationSeconds": 46.198,
+  "totalFrames": 2772,
+  "voice": "vi-VN-HoaiMyNeural (ULIS phát âm iu-líts)",
+  "bgmStyle": "Chill-Pop Groove 124 BPM (inspired by Sample.mp4)",
+  "scenes": [
+    {
+      "id": "scene_00",
+      "sceneIndex": 0,
+      "title": "01. Trang chủ & Lối tắt",
+      "startFrame": 0,
+      "endFrame": 650,
+      "startMs": 0.0,
+      "endMs": 10840.0
+    },
+    {
+      "id": "scene_01",
+      "sceneIndex": 1,
+      "title": "02. Sự kiện • Lọc & QR 1 chạm",
+      "startFrame": 650,
+      "endFrame": 1447,
+      "startMs": 10840.0,
+      "endMs": 24116.0
+    },
+    {
+      "id": "scene_02",
+      "sceneIndex": 2,
+      "title": "03. Danh bạ 23 CLB",
+      "startFrame": 1447,
+      "endFrame": 2052,
+      "startMs": 24116.0,
+      "endMs": 34200.0
+    },
+    {
+      "id": "scene_03",
+      "sceneIndex": 3,
+      "title": "04. Cert Hub & Mô phỏng ĐRL",
+      "startFrame": 2052,
+      "endFrame": 2772,
+      "startMs": 34200.0,
+      "endMs": 46198.0
+    }
+  ],
+  "words": [
+    {
+      "word": "Hướng",
+      "scene": 0,
+      "startMs": 280.0,
+      "endMs": 728.2,
+      "startFrame": 17,
+      "endFrame": 44
+    },
+    {
+      "word": "dẫn",
+      "scene": 0,
+      "startMs": 751.8,
+      "endMs": 1200.0,
+      "startFrame": 45,
+      "endFrame": 72
+    },
+    {
+      "word": "nhanh",
+      "scene": 0,
+      "startMs": 1223.5,
+      "endMs": 1671.7,
+      "startFrame": 73,
+      "endFrame": 100
+    },
+    {
+      "word": "ULIS",
+      "scene": 0,
+      "startMs": 1695.3,
+      "endMs": 2143.5,
+      "startFrame": 102,
+      "endFrame": 129
+    },
+    {
+      "word": "Vibe:",
+      "scene": 0,
+      "startMs": 2167.1,
+      "endMs": 2615.3,
+      "startFrame": 130,
+      "endFrame": 157
+    },
+    {
+      "word": "tại",
+      "scene": 0,
+      "startMs": 2638.9,
+      "endMs": 3087.0,
+      "startFrame": 158,
+      "endFrame": 185
+    },
+    {
+      "word": "Trang",
+      "scene": 0,
+      "startMs": 3110.6,
+      "endMs": 3558.8,
+      "startFrame": 187,
+      "endFrame": 214
+    },
+    {
+      "word": "chủ,",
+      "scene": 0,
+      "startMs": 3582.4,
+      "endMs": 4030.6,
+      "startFrame": 215,
+      "endFrame": 242
+    },
+    {
+      "word": "dùng",
+      "scene": 0,
+      "startMs": 4054.2,
+      "endMs": 4502.4,
+      "startFrame": 243,
+      "endFrame": 270
+    },
+    {
+      "word": "thanh",
+      "scene": 0,
+      "startMs": 4525.9,
+      "endMs": 4974.1,
+      "startFrame": 272,
+      "endFrame": 298
+    },
+    {
+      "word": "tìm",
+      "scene": 0,
+      "startMs": 4997.7,
+      "endMs": 5445.9,
+      "startFrame": 300,
+      "endFrame": 327
+    },
+    {
+      "word": "kiếm",
+      "scene": 0,
+      "startMs": 5469.5,
+      "endMs": 5917.7,
+      "startFrame": 328,
+      "endFrame": 355
+    },
+    {
+      "word": "nhanh",
+      "scene": 0,
+      "startMs": 5941.3,
+      "endMs": 6389.4,
+      "startFrame": 356,
+      "endFrame": 383
+    },
+    {
+      "word": "hoặc",
+      "scene": 0,
+      "startMs": 6413.0,
+      "endMs": 6861.2,
+      "startFrame": 385,
+      "endFrame": 412
+    },
+    {
+      "word": "bấm",
+      "scene": 0,
+      "startMs": 6884.8,
+      "endMs": 7333.0,
+      "startFrame": 413,
+      "endFrame": 440
+    },
+    {
+      "word": "lối",
+      "scene": 0,
+      "startMs": 7356.6,
+      "endMs": 7804.8,
+      "startFrame": 441,
+      "endFrame": 468
+    },
+    {
+      "word": "tắt",
+      "scene": 0,
+      "startMs": 7828.3,
+      "endMs": 8276.5,
+      "startFrame": 470,
+      "endFrame": 497
+    },
+    {
+      "word": "để",
+      "scene": 0,
+      "startMs": 8300.1,
+      "endMs": 8748.3,
+      "startFrame": 498,
+      "endFrame": 525
+    },
+    {
+      "word": "vào",
+      "scene": 0,
+      "startMs": 8771.9,
+      "endMs": 9220.1,
+      "startFrame": 526,
+      "endFrame": 553
+    },
+    {
+      "word": "chuyên",
+      "scene": 0,
+      "startMs": 9243.7,
+      "endMs": 9691.8,
+      "startFrame": 555,
+      "endFrame": 582
+    },
+    {
+      "word": "mục.",
+      "scene": 0,
+      "startMs": 9715.4,
+      "endMs": 10163.6,
+      "startFrame": 583,
+      "endFrame": 610
+    },
+    {
+      "word": "Tab",
+      "scene": 1,
+      "startMs": 11040.0,
+      "endMs": 11527.0,
+      "startFrame": 662,
+      "endFrame": 692
+    },
+    {
+      "word": "Sự",
+      "scene": 1,
+      "startMs": 11552.6,
+      "endMs": 12039.6,
+      "startFrame": 693,
+      "endFrame": 722
+    },
+    {
+      "word": "kiện:",
+      "scene": 1,
+      "startMs": 12065.3,
+      "endMs": 12552.3,
+      "startFrame": 724,
+      "endFrame": 753
+    },
+    {
+      "word": "gõ",
+      "scene": 1,
+      "startMs": 12577.9,
+      "endMs": 13064.9,
+      "startFrame": 755,
+      "endFrame": 784
+    },
+    {
+      "word": "từ",
+      "scene": 1,
+      "startMs": 13090.6,
+      "endMs": 13577.6,
+      "startFrame": 785,
+      "endFrame": 815
+    },
+    {
+      "word": "khóa",
+      "scene": 1,
+      "startMs": 13603.2,
+      "endMs": 14090.2,
+      "startFrame": 816,
+      "endFrame": 845
+    },
+    {
+      "word": "tìm",
+      "scene": 1,
+      "startMs": 14115.8,
+      "endMs": 14602.9,
+      "startFrame": 847,
+      "endFrame": 876
+    },
+    {
+      "word": "trong",
+      "scene": 1,
+      "startMs": 14628.5,
+      "endMs": 15115.5,
+      "startFrame": 878,
+      "endFrame": 907
+    },
+    {
+      "word": "220+",
+      "scene": 1,
+      "startMs": 15141.1,
+      "endMs": 15628.1,
+      "startFrame": 908,
+      "endFrame": 938
+    },
+    {
+      "word": "sự",
+      "scene": 1,
+      "startMs": 15653.8,
+      "endMs": 16140.8,
+      "startFrame": 939,
+      "endFrame": 968
+    },
+    {
+      "word": "kiện,",
+      "scene": 1,
+      "startMs": 16166.4,
+      "endMs": 16653.4,
+      "startFrame": 970,
+      "endFrame": 999
+    },
+    {
+      "word": "lọc",
+      "scene": 1,
+      "startMs": 16679.0,
+      "endMs": 17166.1,
+      "startFrame": 1001,
+      "endFrame": 1030
+    },
+    {
+      "word": "theo",
+      "scene": 1,
+      "startMs": 17191.7,
+      "endMs": 17678.7,
+      "startFrame": 1032,
+      "endFrame": 1061
+    },
+    {
+      "word": "tháng",
+      "scene": 1,
+      "startMs": 17704.3,
+      "endMs": 18191.3,
+      "startFrame": 1062,
+      "endFrame": 1091
+    },
+    {
+      "word": "hoặc",
+      "scene": 1,
+      "startMs": 18217.0,
+      "endMs": 18704.0,
+      "startFrame": 1093,
+      "endFrame": 1122
+    },
+    {
+      "word": "A1–A3,",
+      "scene": 1,
+      "startMs": 18729.6,
+      "endMs": 19216.6,
+      "startFrame": 1124,
+      "endFrame": 1153
+    },
+    {
+      "word": "xem",
+      "scene": 1,
+      "startMs": 19242.2,
+      "endMs": 19729.3,
+      "startFrame": 1155,
+      "endFrame": 1184
+    },
+    {
+      "word": "chi",
+      "scene": 1,
+      "startMs": 19754.9,
+      "endMs": 20241.9,
+      "startFrame": 1185,
+      "endFrame": 1215
+    },
+    {
+      "word": "tiết,",
+      "scene": 1,
+      "startMs": 20267.5,
+      "endMs": 20754.5,
+      "startFrame": 1216,
+      "endFrame": 1245
+    },
+    {
+      "word": "lưu",
+      "scene": 1,
+      "startMs": 20780.2,
+      "endMs": 21267.2,
+      "startFrame": 1247,
+      "endFrame": 1276
+    },
+    {
+      "word": "lịch",
+      "scene": 1,
+      "startMs": 21292.8,
+      "endMs": 21779.8,
+      "startFrame": 1278,
+      "endFrame": 1307
+    },
+    {
+      "word": "&",
+      "scene": 1,
+      "startMs": 21805.4,
+      "endMs": 22292.5,
+      "startFrame": 1308,
+      "endFrame": 1338
+    },
+    {
+      "word": "lấy",
+      "scene": 1,
+      "startMs": 22318.1,
+      "endMs": 22805.1,
+      "startFrame": 1339,
+      "endFrame": 1368
+    },
+    {
+      "word": "QR.",
+      "scene": 1,
+      "startMs": 22830.7,
+      "endMs": 23317.7,
+      "startFrame": 1370,
+      "endFrame": 1399
+    },
+    {
+      "word": "Tab",
+      "scene": 2,
+      "startMs": 24316.0,
+      "endMs": 24734.0,
+      "startFrame": 1459,
+      "endFrame": 1484
+    },
+    {
+      "word": "CLB:",
+      "scene": 2,
+      "startMs": 24756.0,
+      "endMs": 25173.9,
+      "startFrame": 1485,
+      "endFrame": 1510
+    },
+    {
+      "word": "duyệt",
+      "scene": 2,
+      "startMs": 25195.9,
+      "endMs": 25613.9,
+      "startFrame": 1512,
+      "endFrame": 1537
+    },
+    {
+      "word": "23",
+      "scene": 2,
+      "startMs": 25635.9,
+      "endMs": 26053.8,
+      "startFrame": 1538,
+      "endFrame": 1563
+    },
+    {
+      "word": "câu",
+      "scene": 2,
+      "startMs": 26075.8,
+      "endMs": 26493.8,
+      "startFrame": 1565,
+      "endFrame": 1590
+    },
+    {
+      "word": "lạc",
+      "scene": 2,
+      "startMs": 26515.8,
+      "endMs": 26933.7,
+      "startFrame": 1591,
+      "endFrame": 1616
+    },
+    {
+      "word": "bộ",
+      "scene": 2,
+      "startMs": 26955.7,
+      "endMs": 27373.7,
+      "startFrame": 1617,
+      "endFrame": 1642
+    },
+    {
+      "word": "theo",
+      "scene": 2,
+      "startMs": 27395.7,
+      "endMs": 27813.7,
+      "startFrame": 1644,
+      "endFrame": 1669
+    },
+    {
+      "word": "3",
+      "scene": 2,
+      "startMs": 27835.6,
+      "endMs": 28253.6,
+      "startFrame": 1670,
+      "endFrame": 1695
+    },
+    {
+      "word": "nhóm",
+      "scene": 2,
+      "startMs": 28275.6,
+      "endMs": 28693.6,
+      "startFrame": 1697,
+      "endFrame": 1722
+    },
+    {
+      "word": "Học",
+      "scene": 2,
+      "startMs": 28715.6,
+      "endMs": 29133.5,
+      "startFrame": 1723,
+      "endFrame": 1748
+    },
+    {
+      "word": "thuật,",
+      "scene": 2,
+      "startMs": 29155.5,
+      "endMs": 29573.5,
+      "startFrame": 1749,
+      "endFrame": 1774
+    },
+    {
+      "word": "Năng",
+      "scene": 2,
+      "startMs": 29595.5,
+      "endMs": 30013.4,
+      "startFrame": 1776,
+      "endFrame": 1801
+    },
+    {
+      "word": "khiếu,",
+      "scene": 2,
+      "startMs": 30035.4,
+      "endMs": 30453.4,
+      "startFrame": 1802,
+      "endFrame": 1827
+    },
+    {
+      "word": "Tình",
+      "scene": 2,
+      "startMs": 30475.4,
+      "endMs": 30893.3,
+      "startFrame": 1829,
+      "endFrame": 1854
+    },
+    {
+      "word": "nguyện",
+      "scene": 2,
+      "startMs": 30915.3,
+      "endMs": 31333.3,
+      "startFrame": 1855,
+      "endFrame": 1880
+    },
+    {
+      "word": "và",
+      "scene": 2,
+      "startMs": 31355.3,
+      "endMs": 31773.2,
+      "startFrame": 1881,
+      "endFrame": 1906
+    },
+    {
+      "word": "mở",
+      "scene": 2,
+      "startMs": 31795.2,
+      "endMs": 32213.2,
+      "startFrame": 1908,
+      "endFrame": 1933
+    },
+    {
+      "word": "đơn",
+      "scene": 2,
+      "startMs": 32235.2,
+      "endMs": 32653.2,
+      "startFrame": 1934,
+      "endFrame": 1959
+    },
+    {
+      "word": "ứng",
+      "scene": 2,
+      "startMs": 32675.2,
+      "endMs": 33093.1,
+      "startFrame": 1961,
+      "endFrame": 1986
+    },
+    {
+      "word": "tuyển.",
+      "scene": 2,
+      "startMs": 33115.1,
+      "endMs": 33533.1,
+      "startFrame": 1987,
+      "endFrame": 2012
+    },
+    {
+      "word": "Tab",
+      "scene": 3,
+      "startMs": 34400.0,
+      "endMs": 34849.7,
+      "startFrame": 2064,
+      "endFrame": 2091
+    },
+    {
+      "word": "Cert",
+      "scene": 3,
+      "startMs": 34873.4,
+      "endMs": 35323.1,
+      "startFrame": 2092,
+      "endFrame": 2119
+    },
+    {
+      "word": "Hub:",
+      "scene": 3,
+      "startMs": 35346.8,
+      "endMs": 35796.5,
+      "startFrame": 2121,
+      "endFrame": 2148
+    },
+    {
+      "word": "tra",
+      "scene": 3,
+      "startMs": 35820.1,
+      "endMs": 36269.8,
+      "startFrame": 2149,
+      "endFrame": 2176
+    },
+    {
+      "word": "cứu",
+      "scene": 3,
+      "startMs": 36293.5,
+      "endMs": 36743.2,
+      "startFrame": 2178,
+      "endFrame": 2205
+    },
+    {
+      "word": "A1–A3,",
+      "scene": 3,
+      "startMs": 36766.9,
+      "endMs": 37216.6,
+      "startFrame": 2206,
+      "endFrame": 2233
+    },
+    {
+      "word": "xem",
+      "scene": 3,
+      "startMs": 37240.2,
+      "endMs": 37689.9,
+      "startFrame": 2234,
+      "endFrame": 2261
+    },
+    {
+      "word": "sự",
+      "scene": 3,
+      "startMs": 37713.6,
+      "endMs": 38163.3,
+      "startFrame": 2263,
+      "endFrame": 2290
+    },
+    {
+      "word": "kiện",
+      "scene": 3,
+      "startMs": 38187.0,
+      "endMs": 38636.7,
+      "startFrame": 2291,
+      "endFrame": 2318
+    },
+    {
+      "word": "tương",
+      "scene": 3,
+      "startMs": 38660.3,
+      "endMs": 39110.0,
+      "startFrame": 2320,
+      "endFrame": 2347
+    },
+    {
+      "word": "ứng,",
+      "scene": 3,
+      "startMs": 39133.7,
+      "endMs": 39583.4,
+      "startFrame": 2348,
+      "endFrame": 2375
+    },
+    {
+      "word": "tích",
+      "scene": 3,
+      "startMs": 39607.1,
+      "endMs": 40056.8,
+      "startFrame": 2376,
+      "endFrame": 2403
+    },
+    {
+      "word": "chọn",
+      "scene": 3,
+      "startMs": 40080.4,
+      "endMs": 40530.1,
+      "startFrame": 2405,
+      "endFrame": 2432
+    },
+    {
+      "word": "bảng",
+      "scene": 3,
+      "startMs": 40553.8,
+      "endMs": 41003.5,
+      "startFrame": 2433,
+      "endFrame": 2460
+    },
+    {
+      "word": "mô",
+      "scene": 3,
+      "startMs": 41027.2,
+      "endMs": 41476.9,
+      "startFrame": 2462,
+      "endFrame": 2489
+    },
+    {
+      "word": "phỏng",
+      "scene": 3,
+      "startMs": 41500.5,
+      "endMs": 41950.2,
+      "startFrame": 2490,
+      "endFrame": 2517
+    },
+    {
+      "word": "ĐRL",
+      "scene": 3,
+      "startMs": 41973.9,
+      "endMs": 42423.6,
+      "startFrame": 2518,
+      "endFrame": 2545
+    },
+    {
+      "word": "đạt",
+      "scene": 3,
+      "startMs": 42447.3,
+      "endMs": 42897.0,
+      "startFrame": 2547,
+      "endFrame": 2574
+    },
+    {
+      "word": "Sinh",
+      "scene": 3,
+      "startMs": 42920.6,
+      "endMs": 43370.3,
+      "startFrame": 2575,
+      "endFrame": 2602
+    },
+    {
+      "word": "viên",
+      "scene": 3,
+      "startMs": 43394.0,
+      "endMs": 43843.7,
+      "startFrame": 2604,
+      "endFrame": 2631
+    },
+    {
+      "word": "5",
+      "scene": 3,
+      "startMs": 43867.4,
+      "endMs": 44317.1,
+      "startFrame": 2632,
+      "endFrame": 2659
+    },
+    {
+      "word": "Tốt.",
+      "scene": 3,
+      "startMs": 44340.7,
+      "endMs": 44790.4,
+      "startFrame": 2660,
+      "endFrame": 2687
+    }
+  ]
+}

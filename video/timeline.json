@@ -1,0 +1,21 @@
+{
+  "project": "ULIS Vibe — Full-Size Screen Studio Web Walkthrough",
+  "version": "5.0.0",
+  "fps": 60,
+  "durationSeconds": 46.20,
+  "totalFrames": 2772,
+  "resolution": { "width": 1920, "height": 1080 },
+  "aspectRatio": "16:9",
+  "style": "Full-Size Web Screen Studio Auto-Zoom & Guided Walkthrough",
+  "audio": {
+    "voice": "vi-VN-HoaiMyNeural (ULIS phát âm iu-líts)",
+    "bgm": "Chill-Pop Groove 124 BPM (Sample.mp4 style)",
+    "mix": "assets/full_mix_v5.mp3"
+  },
+  "scenes": [
+    { "id": "scene_00", "title": "01. Trang chủ & Lối tắt", "startFrame": 0, "endFrame": 649 },
+    { "id": "scene_01", "title": "02. Sự kiện • Lọc & QR 1 chạm", "startFrame": 650, "endFrame": 1446 },
+    { "id": "scene_02", "title": "03. Danh bạ 23 CLB", "startFrame": 1447, "endFrame": 2051 },
+    { "id": "scene_03", "title": "04. Cert Hub & Mô phỏng ĐRL", "startFrame": 2052, "endFrame": 2771 }
+  ]
+}

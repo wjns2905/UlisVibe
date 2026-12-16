@@ -1,0 +1,20 @@
+# Caches & dependencies
+assets/.photo_cache/
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# Internal reference docs / sample raw video (not part of hosted site)
+Tài liệu update/
+
+# Environment & secrets
+.env
+.env.*
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

@@ -1,0 +1,189 @@
+{
+  "states": {
+    "home_top": "./assets/screens_v5/home_top.webp",
+    "home_intro": "./assets/screens_v5/home_intro.webp",
+    "events_top": "./assets/screens_v5/events_top.webp",
+    "events_grid": "./assets/screens_v5/events_grid.webp",
+    "events_typed": "./assets/screens_v5/events_typed.webp",
+    "events_modal": "./assets/screens_v5/events_modal.webp",
+    "events_modal_qr": "./assets/screens_v5/events_modal_qr.webp",
+    "events_saved": "./assets/screens_v5/events_saved.webp",
+    "clubs_top": "./assets/screens_v5/clubs_top.webp",
+    "clubs_grid": "./assets/screens_v5/clubs_grid.webp",
+    "clubs_filtered": "./assets/screens_v5/clubs_filtered.webp",
+    "clubs_modal": "./assets/screens_v5/clubs_modal.webp",
+    "cert_top": "./assets/screens_v5/cert_top.webp",
+    "cert_drl": "./assets/screens_v5/cert_drl.webp",
+    "cert_drl_active": "./assets/screens_v5/cert_drl_active.webp"
+  },
+  "coords": {
+    "nav_events": {
+      "x": 606,
+      "y": 26,
+      "w": 66,
+      "h": 28,
+      "cx": 639,
+      "cy": 40
+    },
+    "nav_clubs": {
+      "x": 676,
+      "y": 26,
+      "w": 47,
+      "h": 28,
+      "cx": 700,
+      "cy": 40
+    },
+    "nav_cert": {
+      "x": 816,
+      "y": 26,
+      "w": 78,
+      "h": 28,
+      "cx": 855,
+      "cy": 40
+    },
+    "header_search": {
+      "x": 1171,
+      "y": 25,
+      "w": 176,
+      "h": 30,
+      "cx": 1259,
+      "cy": 40
+    },
+    "hero_btn_events": {
+      "x": 352,
+      "y": 453,
+      "w": 234,
+      "h": 44,
+      "cx": 469,
+      "cy": 475
+    },
+    "home_shortcut_events": {
+      "x": 887,
+      "y": 696,
+      "w": 204,
+      "h": 58,
+      "cx": 989,
+      "cy": 725
+    },
+    "home_shortcut_clubs": {
+      "x": 1101,
+      "y": 696,
+      "w": 204,
+      "h": 58,
+      "cx": 1203,
+      "cy": 725
+    },
+    "home_shortcut_cert": {
+      "x": 887,
+      "y": 764,
+      "w": 204,
+      "h": 58,
+      "cx": 989,
+      "cy": 793
+    },
+    "events_search_input": {
+      "x": 373,
+      "y": 125,
+      "w": 285,
+      "h": 42,
+      "cx": 515,
+      "cy": 146
+    },
+    "events_cert_select": {
+      "x": 966,
+      "y": 125,
+      "w": 285,
+      "h": 42,
+      "cx": 1108,
+      "cy": 146
+    },
+    "events_month_select": {
+      "x": 670,
+      "y": 125,
+      "w": 285,
+      "h": 42,
+      "cx": 812,
+      "cy": 146
+    },
+    "events_hackathon_card": {
+      "x": 352,
+      "y": 287,
+      "w": 289,
+      "h": 292,
+      "cx": 497,
+      "cy": 433
+    },
+    "modal_save_btn": {
+      "x": 629,
+      "y": 913,
+      "w": 135,
+      "h": 42,
+      "cx": 696,
+      "cy": 934
+    },
+    "modal_reg_btn": {
+      "x": 1063,
+      "y": 914,
+      "w": 228,
+      "h": 40,
+      "cx": 1177,
+      "cy": 934
+    },
+    "clubs_tab_academic": {
+      "x": 478,
+      "y": 125,
+      "w": 144,
+      "h": 36,
+      "cx": 550,
+      "cy": 143
+    },
+    "clubs_ec_card": {
+      "x": 352,
+      "y": 246,
+      "w": 289,
+      "h": 339,
+      "cx": 497,
+      "cy": 416
+    },
+    "clubs_apply_btn": {
+      "x": 650,
+      "y": 1001,
+      "w": 140,
+      "h": 16,
+      "cx": 720,
+      "cy": 1009
+    },
+    "cert_filter_a1": {
+      "x": 1000,
+      "y": 1375,
+      "w": 236,
+      "h": 32,
+      "cx": 1118,
+      "cy": 1391
+    },
+    "cert_drl_a1": {
+      "x": 402,
+      "y": 463,
+      "w": 624,
+      "h": 6,
+      "cx": 714,
+      "cy": 466
+    },
+    "cert_drl_a2": {
+      "x": 402,
+      "y": 569,
+      "w": 624,
+      "h": 6,
+      "cx": 714,
+      "cy": 572
+    },
+    "cert_drl_btn": {
+      "x": 1406,
+      "y": 169,
+      "w": 129,
+      "h": 36,
+      "cx": 1471,
+      "cy": 187
+    }
+  }
+}
